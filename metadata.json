@@ -1,0 +1,6 @@
+{
+  "name": "Velvetique Beauty",
+  "description": "Luxury clean skincare, makeup, and botanical beauty storefront with curated essentials, wishlist, cart, and order tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
