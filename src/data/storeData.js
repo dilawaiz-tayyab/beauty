@@ -1,10 +1,17 @@
+import heroCollectionImg from '../assets/images/hero_skincare_collection_1798305829907.jpg';
+import promoBotanicalsImg from '../assets/images/promo_rose_botanicals_1798305829847.jpg';
+import faceWashImg from '../assets/images/product_face_wash_1798305830287.jpg';
+import niacinamideSerumImg from '../assets/images/product_niacinamide_serum_1798305830322.jpg';
+import gelMoisturizerImg from '../assets/images/product_gel_moisturizer_1798305831082.jpg';
+import matteLipstickImg from '../assets/images/product_matte_lipstick_1798305830650.jpg';
+
 export const STORE_IMAGES = {
-  heroCollection: '/src/assets/images/hero_skincare_collection_1798305829907.jpg',
-  promoBotanicals: '/src/assets/images/promo_rose_botanicals_1798305829847.jpg',
-  faceWash: '/src/assets/images/product_face_wash_1798305830287.jpg',
-  niacinamideSerum: '/src/assets/images/product_niacinamide_serum_1798305830322.jpg',
-  gelMoisturizer: '/src/assets/images/product_gel_moisturizer_1798305831082.jpg',
-  matteLipstick: '/src/assets/images/product_matte_lipstick_1798305830650.jpg',
+  heroCollection: heroCollectionImg,
+  promoBotanicals: promoBotanicalsImg,
+  faceWash: faceWashImg,
+  niacinamideSerum: niacinamideSerumImg,
+  gelMoisturizer: gelMoisturizerImg,
+  matteLipstick: matteLipstickImg,
 };
 
 export const CURRENCY_SYMBOL = 'Rs.';
